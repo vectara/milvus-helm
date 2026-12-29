@@ -102,6 +102,9 @@ spec:
           - name: metrics
             containerPort: 9091
             protocol: TCP
+        {{- with .Values.proxy.extraContainerPorts }}
+          {{- toYaml . | nindent 10 }}
+        {{- end }}
         {{- if .Values.livenessProbe.enabled }}
         livenessProbe:
           tcpSocket:
