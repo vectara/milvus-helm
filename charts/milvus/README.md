@@ -477,6 +477,7 @@ The following table lists the configurable parameters of the Milvus Query Node c
 | `queryNode.profiling.enabled`             | Whether to enable live profiling                   | `false`                                          |
 | `queryNode.extraEnv`                      | Additional Milvus Query Node container environment variables | `[]`                                     |
 | `queryNode.strategy`                      | Deployment strategy configuration |  RollingUpdate                                         |
+| `queryNode.minReadySeconds`               | Seconds a new Deployment pod must stay Ready before the roll goes on; 0 = off | `0`                                    |
 | `queryNode.annotations`                    | Additional pod annotations | `{}` |
 | `queryNode.hpa` | Enable hpa for query node | false |
 | `queryNode.minReplicas` | Specify the minimum number of replicas | 1 |

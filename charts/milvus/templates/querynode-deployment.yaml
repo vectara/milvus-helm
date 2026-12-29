@@ -20,6 +20,12 @@ spec:
   strategy:
     {{- toYaml . | nindent 4 }}
   {{- end }}
+  {{- with int .Values.queryNode.minReadySeconds }}
+  minReadySeconds: {{ . }}
+  {{- /* The API server rejects a deadline (default 600) that is not above minReadySeconds;
+         900 on top leaves time for a new node and the pod start. */}}
+  progressDeadlineSeconds: {{ add . 900 }}
+  {{- end }}
   selector:
     matchLabels:
 {{ include "milvus.matchLabels" . | indent 6 }}

@@ -408,6 +408,9 @@ queryNode:
   # Deployment strategy, default is RollingUpdate
   # Ref: https://kubernetes.io/docs/concepts/workloads/controllers/deployment/#rolling-update-deployment
   strategy: {}
+  # Deployment only: seconds a new pod must stay Ready before the roll stops the next old one. Ready does not
+  # mean loaded, so keep this above terminationGracePeriodSeconds or two old pods can drain at once. 0 = off.
+  minReadySeconds: 0
   annotations: {}
   persistence:
     ## Backing store for the querynode on-disk segment cache
