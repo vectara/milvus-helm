@@ -282,6 +282,8 @@ proxy:
   securityContext: {}
   containerSecurityContext: {}
   topologySpreadConstraints: []  # Component specific topologySpreadConstraints
+  # Ports to declare in addition to the chart's own, as Kubernetes containerPorts.
+  extraContainerPorts: []
   extraEnv: []
   heaptrack:
     enabled: false
@@ -590,6 +592,8 @@ mixCoordinator:
   securityContext: {}
   containerSecurityContext: {}
   topologySpreadConstraints: []  # Component specific topologySpreadConstraints
+  # Ports to declare in addition to the chart's own, as Kubernetes containerPorts.
+  extraContainerPorts: []
   extraEnv: []
   heaptrack:
     enabled: false
@@ -617,6 +621,8 @@ streamingNode:
   tolerations: []
   securityContext: {}
   containerSecurityContext: {}
+  # Ports to declare in addition to the chart's own, as Kubernetes containerPorts.
+  extraContainerPorts: []
   extraEnv: []
   heaptrack:
     enabled: false

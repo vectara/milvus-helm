@@ -446,6 +446,7 @@ The following table lists the configurable parameters of the Milvus Proxy compon
 | `proxy.heaptrack.enabled`                 | Whether to enable heaptrack                             | `false`       |
 | `proxy.profiling.enabled`                 | Whether to enable live profiling                        | `false`       |
 | `proxy.extraEnv`                          | Additional Milvus Proxy container environment variables | `[]`          |
+| `proxy.extraContainerPorts` | Ports to declare on the Milvus Proxy container in addition to the chart's own | `[]` |
 | `proxy.http.enabled`                      | Enable rest api for Milvus Proxy                        | `true`        |
 | `proxy.maxUserNum`                       | Modify the Milvus maximum user limit                    | `100`         |
 | `proxy.maxRoleNum`                       | Modify the Milvus maximum role limit                    | `10`          |
@@ -527,6 +528,7 @@ The following table lists the configurable parameters of the Milvus Mix Coordina
 | `mixCoordinator.profiling.enabled`       | Whether to enable live profiling                   | `false`                                          |
 | `mixCoordinator.activeStandby.enabled`   | Whether to enable active-standby                   | `false`                                          |
 | `mixCoordinator.extraEnv`                | Additional Milvus Mix Coordinator container environment variables | `[]`                               |
+| `mixCoordinator.extraContainerPorts` | Ports to declare on the Milvus Mix Coordinator container in addition to the chart's own | `[]` |
 | `mixCoordinator.service.type`                        | Service type                                  | `ClusterIP`                                 |
 | `mixCoordinator.service.annotations`                 | Service annotations                           | `{}`                                        |
 | `mixCoordinator.service.labels`                      | Service custom labels                         | `{}`                                        |
@@ -554,6 +556,7 @@ The following table lists the configurable parameters of the Milvus Streaming No
 | `streamingNode.heaptrack.enabled`         | Whether to enable heaptrack                            | `false`       |
 | `streamingNode.profiling.enabled`         | Whether to enable live profiling                       | `false`       |
 | `streamingNode.extraEnv`                  | Additional Milvus Streaming Node container environment variables | `[]`  |
+| `streamingNode.extraContainerPorts` | Ports to declare on the Milvus Streaming Node container in addition to the chart's own | `[]` |
 | `streamingNode.strategy`                  | Deployment strategy configuration                       | `{}`          |
 
 
