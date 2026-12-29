@@ -379,6 +379,7 @@ The following table lists the configurable parameters of the Milvus Proxy compon
 | `proxy.heaptrack.enabled`                 | Whether to enable heaptrack                             | `false`       |
 | `proxy.profiling.enabled`                 | Whether to enable live profiling                        | `false`       |
 | `proxy.extraEnv`                          | Additional Milvus Proxy container environment variables | `[]`          |
+| `proxy.extraContainerPorts` | Ports to declare on the Milvus Proxy container in addition to the chart's own | `[]` |
 | `proxy.http.enabled`                      | Enable rest api for Milvus Proxy                        | `true`        |
 | `proxy.maxUserNum`                       | Modify the Milvus maximum user limit                    | `100`         |
 | `proxy.maxRoleNum`                       | Modify the Milvus maximum role limit                    | `10`          |
@@ -575,6 +576,7 @@ The following table lists the configurable parameters of the Milvus Mixture Coor
 | `mixCoordinator.profiling.enabled`       | Whether to enable live profiling                   | `false`                                          |
 | `mixCoordinator.activeStandby.enabled`   | Whether to enable active-standby                   | `false`                                          |
 | `mixCoordinator.extraEnv`                | Additional Milvus Data Coordinator container environment variables | `[]`                               |
+| `mixCoordinator.extraContainerPorts` | Ports to declare on the Milvus Mix Coordinator container in addition to the chart's own | `[]` |
 | `mixCoordinator.service.type`                        | Service type                                  | `ClusterIP`                                 |
 | `mixCoordinator.service.annotations`                 | Service annotations                           | `{}`                                        |
 | `mixCoordinator.service.labels`                      | Service custom labels                         | `{}`                                        |
